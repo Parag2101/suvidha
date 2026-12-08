@@ -1,0 +1,11 @@
+__pycache__/
+.pytest_cache/
+*.py[cod]
+
+# Downloadable source data and large generated datasets stay local.
+data/raw/*.xlsx
+data/raw/*.part
+data/raw/*.invalid
+data/processed/
+data/splits/
+outputs/pilot/

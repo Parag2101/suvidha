@@ -1,0 +1,316 @@
+{
+  "training_started": false,
+  "status": "blocked",
+  "training_progress": {
+    "epochs_completed": 0,
+    "episodes_completed": 0,
+    "fraction_of_training_completed": 0.0
+  },
+  "execution_environment": {
+    "python_version": "3.12.10",
+    "torch_installed": false,
+    "transformers_installed": false,
+    "nvidia_smi_available": false,
+    "gpu_status": "not verified; torch and nvidia-smi are unavailable"
+  },
+  "modes": {
+    "mds": {
+      "train": {
+        "error": "No usable mds examples in data\\splits\\train.jsonl; observed 279549 rows, exclusions={'not_multi_document': 279529, 'invalid_document': 17, 'missing_reference_summary': 3}. No training was started.",
+        "scan": {
+          "path": "data\\splits\\train.jsonl",
+          "expected_split": "train",
+          "mode": "mds",
+          "rows_seen": 279549,
+          "usable_rows": 0,
+          "skip_reasons": {
+            "not_multi_document": 279529,
+            "invalid_document": 17,
+            "missing_reference_summary": 3
+          },
+          "sample_failures": [
+            {
+              "line": 1,
+              "reason": "not_multi_document"
+            },
+            {
+              "line": 2,
+              "reason": "not_multi_document"
+            },
+            {
+              "line": 3,
+              "reason": "not_multi_document"
+            },
+            {
+              "line": 4,
+              "reason": "not_multi_document"
+            },
+            {
+              "line": 5,
+              "reason": "not_multi_document"
+            },
+            {
+              "line": 6,
+              "reason": "not_multi_document"
+            },
+            {
+              "line": 7,
+              "reason": "not_multi_document"
+            },
+            {
+              "line": 8,
+              "reason": "not_multi_document"
+            },
+            {
+              "line": 9,
+              "reason": "not_multi_document"
+            },
+            {
+              "line": 10,
+              "reason": "not_multi_document"
+            },
+            {
+              "line": 11,
+              "reason": "not_multi_document"
+            },
+            {
+              "line": 12,
+              "reason": "not_multi_document"
+            },
+            {
+              "line": 13,
+              "reason": "not_multi_document"
+            },
+            {
+              "line": 14,
+              "reason": "not_multi_document"
+            },
+            {
+              "line": 15,
+              "reason": "not_multi_document"
+            },
+            {
+              "line": 16,
+              "reason": "not_multi_document"
+            },
+            {
+              "line": 17,
+              "reason": "not_multi_document"
+            },
+            {
+              "line": 18,
+              "reason": "not_multi_document"
+            },
+            {
+              "line": 19,
+              "reason": "not_multi_document"
+            },
+            {
+              "line": 20,
+              "reason": "not_multi_document"
+            }
+          ]
+        }
+      },
+      "validation": {
+        "error": "No usable mds examples in data\\splits\\validation.jsonl; observed 34664 rows, exclusions={'not_multi_document': 34664}. No training was started.",
+        "scan": {
+          "path": "data\\splits\\validation.jsonl",
+          "expected_split": "validation",
+          "mode": "mds",
+          "rows_seen": 34664,
+          "usable_rows": 0,
+          "skip_reasons": {
+            "not_multi_document": 34664
+          },
+          "sample_failures": [
+            {
+              "line": 1,
+              "reason": "not_multi_document"
+            },
+            {
+              "line": 2,
+              "reason": "not_multi_document"
+            },
+            {
+              "line": 3,
+              "reason": "not_multi_document"
+            },
+            {
+              "line": 4,
+              "reason": "not_multi_document"
+            },
+            {
+              "line": 5,
+              "reason": "not_multi_document"
+            },
+            {
+              "line": 6,
+              "reason": "not_multi_document"
+            },
+            {
+              "line": 7,
+              "reason": "not_multi_document"
+            },
+            {
+              "line": 8,
+              "reason": "not_multi_document"
+            },
+            {
+              "line": 9,
+              "reason": "not_multi_document"
+            },
+            {
+              "line": 10,
+              "reason": "not_multi_document"
+            },
+            {
+              "line": 11,
+              "reason": "not_multi_document"
+            },
+            {
+              "line": 12,
+              "reason": "not_multi_document"
+            },
+            {
+              "line": 13,
+              "reason": "not_multi_document"
+            },
+            {
+              "line": 14,
+              "reason": "not_multi_document"
+            },
+            {
+              "line": 15,
+              "reason": "not_multi_document"
+            },
+            {
+              "line": 16,
+              "reason": "not_multi_document"
+            },
+            {
+              "line": 17,
+              "reason": "not_multi_document"
+            },
+            {
+              "line": 18,
+              "reason": "not_multi_document"
+            },
+            {
+              "line": 19,
+              "reason": "not_multi_document"
+            },
+            {
+              "line": 20,
+              "reason": "not_multi_document"
+            }
+          ]
+        }
+      }
+    },
+    "single_document_sft": {
+      "train": {
+        "path": "data\\splits\\train.jsonl",
+        "expected_split": "train",
+        "mode": "single_document_sft",
+        "rows_seen": 279549,
+        "usable_rows": 279529,
+        "skip_reasons": {
+          "invalid_document": 17,
+          "missing_reference_summary": 3
+        },
+        "sample_failures": [
+          {
+            "line": 6244,
+            "reason": "invalid_document"
+          },
+          {
+            "line": 22832,
+            "reason": "invalid_document"
+          },
+          {
+            "line": 74449,
+            "reason": "invalid_document"
+          },
+          {
+            "line": 160034,
+            "reason": "invalid_document"
+          },
+          {
+            "line": 178516,
+            "reason": "missing_reference_summary"
+          },
+          {
+            "line": 178861,
+            "reason": "invalid_document"
+          },
+          {
+            "line": 186168,
+            "reason": "invalid_document"
+          },
+          {
+            "line": 191237,
+            "reason": "invalid_document"
+          },
+          {
+            "line": 191239,
+            "reason": "invalid_document"
+          },
+          {
+            "line": 193448,
+            "reason": "invalid_document"
+          },
+          {
+            "line": 193474,
+            "reason": "invalid_document"
+          },
+          {
+            "line": 193531,
+            "reason": "invalid_document"
+          },
+          {
+            "line": 202668,
+            "reason": "missing_reference_summary"
+          },
+          {
+            "line": 204381,
+            "reason": "invalid_document"
+          },
+          {
+            "line": 204382,
+            "reason": "invalid_document"
+          },
+          {
+            "line": 205581,
+            "reason": "missing_reference_summary"
+          },
+          {
+            "line": 206425,
+            "reason": "invalid_document"
+          },
+          {
+            "line": 206426,
+            "reason": "invalid_document"
+          },
+          {
+            "line": 239417,
+            "reason": "invalid_document"
+          },
+          {
+            "line": 240646,
+            "reason": "invalid_document"
+          }
+        ]
+      },
+      "validation": {
+        "path": "data\\splits\\validation.jsonl",
+        "expected_split": "validation",
+        "mode": "single_document_sft",
+        "rows_seen": 34664,
+        "usable_rows": 34664,
+        "skip_reasons": {},
+        "sample_failures": []
+      }
+    }
+  }
+}

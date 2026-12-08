@@ -1,0 +1,10 @@
+{
+  "verified_clusters": 0,
+  "mean_documents_per_cluster": null,
+  "median_documents_per_cluster": null,
+  "maximum_documents_per_cluster": null,
+  "clusters_with_multiple_sources_percent": null,
+  "clusters_with_valid_reference_summaries_percent": null,
+  "status": "not_available",
+  "reason": "No cluster/event identifier in the release schema"
+}
