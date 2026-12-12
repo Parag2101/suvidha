@@ -133,13 +133,18 @@ class A3GenerationEnvironment:
     """Token-action episode with EOS termination; reward is supplied externally."""
 
     def __init__(self, example_id: str, eos_token_id: int, max_length: int,
-                 terminal_reward: Callable[[Sequence[int]], float]) -> None:
+                 terminal_reward: Callable[[Sequence[int]], float],
+                 action_vocab_size: int | None = None) -> None:
         if eos_token_id < 0 or max_length <= 0:
             raise ValueError("eos_token_id and max_length must be valid.")
+        vocab_size = eos_token_id + 1 if action_vocab_size is None else action_vocab_size
+        if vocab_size <= eos_token_id:
+            raise ValueError("action_vocab_size must include all token ids through eos_token_id.")
         if terminal_reward is None:
             raise ValueError("A measured terminal_reward callback is required.")
         self.example_id, self.eos = example_id, eos_token_id
         self.max_length, self.terminal_reward = max_length, terminal_reward
+        self.action_vocab_size = vocab_size
         self.reset()
 
     def reset(self) -> GenerationState:
@@ -150,7 +155,8 @@ class A3GenerationEnvironment:
 
     def state(self) -> GenerationState:
         return GenerationState(self.example_id, tuple(self.tokens), self.max_length,
-                               self.eos, self.done)
+                               self.eos, self.done,
+                               action_mask=(True,) * self.action_vocab_size)
 
     def step(self, token_id: int) -> tuple[GenerationState, float, bool, dict[str, Any]]:
         if self.done:

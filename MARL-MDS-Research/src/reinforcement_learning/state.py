@@ -38,3 +38,4 @@ class GenerationState:
     max_length: int
     eos_token_id: int
     done: bool
+    action_mask: tuple[bool, ...] = ()

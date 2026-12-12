@@ -34,7 +34,10 @@ def build_manifest(seed: int = 13) -> dict[str, Any]:
             "batch_size": "not run",
         },
         "checkpoints": "No verified local or loadable training/evaluation checkpoints.",
-        "open_problem": "PyTorch, Transformers, GPU, external datasets and factuality evaluators unavailable.",
+        "open_problem": (
+            "No verified local/loadable checkpoints; GPU unavailable; external datasets "
+            "and factuality evaluators are unavailable."
+        ),
     }
 
 

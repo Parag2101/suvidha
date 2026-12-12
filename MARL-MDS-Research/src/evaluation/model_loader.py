@@ -48,13 +48,20 @@ def model_configurations() -> list[dict[str, Any]]:
 
 
 def validate_checkpoint(spec: ModelSpec) -> dict[str, Any]:
+    torch_available = importlib.util.find_spec("torch") is not None
+    transformers_available = importlib.util.find_spec("transformers") is not None
     result = {
         "model": spec.model_id,
         "checkpoint": spec.checkpoint,
         "status": "blocked",
         "loads": False,
         "parameter_count": None,
-        "reason": "No optional Torch/Transformers runtime or verified local checkpoint.",
+        "reason": (
+            "Optional Torch/Transformers runtime is available, but no verified local "
+            "checkpoint exists and this runner does not download or fabricate baseline loads."
+            if torch_available and transformers_available
+            else "No optional Torch/Transformers runtime or verified local checkpoint."
+        ),
     }
     if spec.model_id == "MARL-MDS":
         result["reason"] = "Agent 3 completed no training and saved no model checkpoint."

@@ -8,23 +8,23 @@
   },
   "execution_environment": {
     "python_version": "3.12.10",
-    "torch_installed": false,
-    "transformers_installed": false,
+    "torch_installed": true,
+    "transformers_installed": true,
     "nvidia_smi_available": false,
-    "gpu_status": "not verified; torch and nvidia-smi are unavailable"
+    "gpu_status": "not verified; no torch runtime probe was run"
   },
   "modes": {
     "mds": {
       "train": {
-        "error": "No usable mds examples in data\\splits\\train.jsonl; observed 279549 rows, exclusions={'not_multi_document': 279529, 'invalid_document': 17, 'missing_reference_summary': 3}. No training was started.",
+        "error": "No usable mds examples in data\\splits\\train.jsonl; observed 278543 rows, exclusions={'not_multi_document': 278523, 'invalid_document': 17, 'missing_reference_summary': 3}. No training was started.",
         "scan": {
           "path": "data\\splits\\train.jsonl",
           "expected_split": "train",
           "mode": "mds",
-          "rows_seen": 279549,
+          "rows_seen": 278543,
           "usable_rows": 0,
           "skip_reasons": {
-            "not_multi_document": 279529,
+            "not_multi_document": 278523,
             "invalid_document": 17,
             "missing_reference_summary": 3
           },
@@ -113,15 +113,15 @@
         }
       },
       "validation": {
-        "error": "No usable mds examples in data\\splits\\validation.jsonl; observed 34664 rows, exclusions={'not_multi_document': 34664}. No training was started.",
+        "error": "No usable mds examples in data\\splits\\validation.jsonl; observed 34542 rows, exclusions={'not_multi_document': 34542}. No training was started.",
         "scan": {
           "path": "data\\splits\\validation.jsonl",
           "expected_split": "validation",
           "mode": "mds",
-          "rows_seen": 34664,
+          "rows_seen": 34542,
           "usable_rows": 0,
           "skip_reasons": {
-            "not_multi_document": 34664
+            "not_multi_document": 34542
           },
           "sample_failures": [
             {
@@ -213,91 +213,91 @@
         "path": "data\\splits\\train.jsonl",
         "expected_split": "train",
         "mode": "single_document_sft",
-        "rows_seen": 279549,
-        "usable_rows": 279529,
+        "rows_seen": 278543,
+        "usable_rows": 278523,
         "skip_reasons": {
           "invalid_document": 17,
           "missing_reference_summary": 3
         },
         "sample_failures": [
           {
-            "line": 6244,
+            "line": 6242,
             "reason": "invalid_document"
           },
           {
-            "line": 22832,
+            "line": 22977,
             "reason": "invalid_document"
           },
           {
-            "line": 74449,
+            "line": 74513,
             "reason": "invalid_document"
           },
           {
-            "line": 160034,
+            "line": 160062,
             "reason": "invalid_document"
           },
           {
-            "line": 178516,
+            "line": 178525,
             "reason": "missing_reference_summary"
           },
           {
-            "line": 178861,
+            "line": 178848,
             "reason": "invalid_document"
           },
           {
-            "line": 186168,
+            "line": 186232,
             "reason": "invalid_document"
           },
           {
-            "line": 191237,
+            "line": 191341,
             "reason": "invalid_document"
           },
           {
-            "line": 191239,
+            "line": 191343,
             "reason": "invalid_document"
           },
           {
-            "line": 193448,
+            "line": 193520,
             "reason": "invalid_document"
           },
           {
-            "line": 193474,
+            "line": 193545,
             "reason": "invalid_document"
           },
           {
-            "line": 193531,
+            "line": 193609,
             "reason": "invalid_document"
           },
           {
-            "line": 202668,
+            "line": 202743,
             "reason": "missing_reference_summary"
           },
           {
-            "line": 204381,
+            "line": 204459,
             "reason": "invalid_document"
           },
           {
-            "line": 204382,
+            "line": 204460,
             "reason": "invalid_document"
           },
           {
-            "line": 205581,
+            "line": 205625,
             "reason": "missing_reference_summary"
           },
           {
-            "line": 206425,
+            "line": 206456,
             "reason": "invalid_document"
           },
           {
-            "line": 206426,
+            "line": 206457,
             "reason": "invalid_document"
           },
           {
-            "line": 239417,
+            "line": 238210,
             "reason": "invalid_document"
           },
           {
-            "line": 240646,
+            "line": 239445,
             "reason": "invalid_document"
           }
         ]
@@ -306,8 +306,8 @@
         "path": "data\\splits\\validation.jsonl",
         "expected_split": "validation",
         "mode": "single_document_sft",
-        "rows_seen": 34664,
-        "usable_rows": 34664,
+        "rows_seen": 34542,
+        "usable_rows": 34542,
         "skip_reasons": {},
         "sample_failures": []
       }

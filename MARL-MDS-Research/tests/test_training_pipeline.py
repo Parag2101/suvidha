@@ -124,3 +124,17 @@ def test_generation_environment_rejects_non_finite_reward():
 
     with pytest.raises(ValueError, match="finite value"):
         environment.step(2)
+
+
+def test_generation_environment_exposes_action_mask_for_rollouts():
+    environment = A3GenerationEnvironment(
+        example_id="example-1",
+        eos_token_id=2,
+        max_length=4,
+        terminal_reward=lambda _: 0.5,
+        action_vocab_size=3,
+    )
+
+    state = environment.reset()
+
+    assert state.action_mask == (True, True, True)

@@ -5,8 +5,8 @@
   "python": "3.12.10",
   "runtime": {
     "python": "3.12.10",
-    "torch_installed": false,
-    "transformers_installed": false,
+    "torch_installed": true,
+    "transformers_installed": true,
     "nvidia_smi": null,
     "cuda_version": null,
     "gpu_model": null
@@ -29,5 +29,5 @@
     "batch_size": "not run"
   },
   "checkpoints": "No verified local or loadable training/evaluation checkpoints.",
-  "open_problem": "PyTorch, Transformers, GPU, external datasets and factuality evaluators unavailable."
+  "open_problem": "No verified local/loadable checkpoints; GPU unavailable; external datasets and factuality evaluators are unavailable."
 }
